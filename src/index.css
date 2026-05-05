@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Gradient */
+body {
+  @apply bg-gradient-to-br from-black via-gray-900 to-purple-900 text-white;
+}
