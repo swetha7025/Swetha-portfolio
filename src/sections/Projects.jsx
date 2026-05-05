@@ -16,19 +16,11 @@ const projects = [
     image: "/projects/portfolio.png",
     description:
       "A modern portfolio showcasing my skills using React and Tailwind.",
-    tech: ["React", "Tailwind", "Node.js"],
-    live: "#",
-    github: "#",
-  },
-  {
-    title: "KNR Filmcity",
-    image: "/projects/movie.png",
-    description:
-      "Movie booking web app with intuitive UI.",
     tech: ["React", "Tailwind"],
     live: "#",
-    github: "#",
+    github: "https://github.com/swetha7025/Swetha-portfolio.git",
   },
+ 
 ];
 
 const Projects = () => {

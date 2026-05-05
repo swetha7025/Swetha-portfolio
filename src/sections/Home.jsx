@@ -25,7 +25,7 @@ const Home = () => {
 
           {/* Image */}
           <div className="w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden 
-                          border-2 border-blue-700 
+                          border-1 border-blue-900 
                           shadow-[0_0_25px_rgba(59,130,246,0.4)]">
 
             <img
@@ -88,19 +88,24 @@ const Home = () => {
 
           {/* Buttons */}
           <div className="mt-6 flex flex-wrap gap-4 justify-center md:justify-start">
-
-            <button className="px-6 py-2 rounded-lg 
-              bg-blue-600 hover:bg-blue-700 
-              shadow-lg shadow-blue-500/30 
-              transition-all duration-300">
-              View Projects
-            </button>
-
-            <button className="px-6 py-2 rounded-lg bg-gray-900 border border-gray-700 
-              hover:border-blue-500 transition-all duration-300">
-              Download Resume
-            </button>
-
+         <a
+          href="#projects"
+         className="px-6 py-2 rounded-lg 
+         bg-blue-600 hover:bg-blue-700 
+         shadow-lg shadow-blue-500/30 
+          transition-all duration-300"
+        >
+          View Projects
+          </a>
+          <a
+           href="/resume.pdf"   // 👈 place your resume in public folder
+           download="Swetha_Resume.pdf"
+           className="px-6 py-2 rounded-lg bg-gray-900 border border-gray-700 
+           hover:border-blue-500 hover:text-blue-400 
+            transition-all duration-300"
+          >
+            Download Resume
+            </a>
           </div>
 
         </div>
