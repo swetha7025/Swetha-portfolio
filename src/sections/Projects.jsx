@@ -17,7 +17,7 @@ const projects = [
     description:
       "A modern portfolio showcasing my skills using React and Tailwind.",
     tech: ["React", "Tailwind"],
-    live: "#",
+    live: "https://swetha-portfolio-eta.vercel.app/",
     github: "https://github.com/swetha7025/Swetha-portfolio.git",
   },
  
